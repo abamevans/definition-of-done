@@ -1,10 +1,19 @@
 # definition-of-done
 
-A launch is done when the job works, the bar is written down, and someone signs it. This kit is a set of templates for that, not a process diagram.
+In a fast-paced world, AI lets a team ship a change every day. Shipping slop is what happens when a green CI run gets mistaken for a finished product. This repo is the final guardrail: a written launch bar that pairs automated checks with a human sign-off.
 
-Inspired by Meaghan Choi's UXCon Vienna 2026 talk, [Design Will Never Be the Same](https://www.youtube.com/watch?v=na1OyJ3E7Kc).
+The four repos are one sequence.
 
-Where a machine can check the work, the item points at [design-review-checks](https://github.com/abamevans/design-review-checks). How the work was built should already follow [designer-agent-rules](https://github.com/abamevans/designer-agent-rules). Whether it should have been built is [should-we-build-this](https://github.com/abamevans/should-we-build-this).
+| Step | Repo | What it stops |
+|---|---|---|
+| Decide | [should-we-build-this](https://github.com/abamevans/should-we-build-this) | Idea slop, before a prototype |
+| Build | [designer-agent-rules](https://github.com/abamevans/designer-agent-rules) | Interface slop, while the work is built |
+| Review | [design-review-checks](https://github.com/abamevans/design-review-checks) | Review slop, on the pull request |
+| Ship | definition-of-done (this repo) | Shipping slop, before anyone calls it shipped |
+
+![Launch gate for the CampTourz color tokens. The machine check passes. Two contrast blockers hold the human sign-off.](assets/launch-gate-example.png)
+
+A launch is done when the job works, the bar is written down, and someone signs it. This kit is a set of templates for that, not a process diagram. Where a machine can check the work, the item points at [design-review-checks](https://github.com/abamevans/design-review-checks). How the work was built should already follow [designer-agent-rules](https://github.com/abamevans/designer-agent-rules). Whether it should have been built is [should-we-build-this](https://github.com/abamevans/should-we-build-this).
 
 ## Templates
 
@@ -18,11 +27,9 @@ Where a machine can check the work, the item points at [design-review-checks](ht
 
 ## A filled packet
 
-[examples/camptourz-color-tokens](examples/camptourz-color-tokens/) is these forms filled for the public CampTourz color and border pass: `css/style.css` and `css/admin.css`, borders at 3:1 or better, blur kept on photos and maps, emerald held to availability and 360. The [design-review report](examples/camptourz-color-tokens/design-review-report.md) is the machine half of that gate.
+[examples/camptourz-color-tokens](examples/camptourz-color-tokens/) is these forms filled for the public CampTourz color and border pass: `css/style.css` and `css/admin.css`, borders at 3:1 or better, blur kept on photos and maps, emerald held to availability and 360. The [design-review report](examples/camptourz-color-tokens/design-review-report.md) is the machine half of that gate. The scorecard above is that packet.
 
-The signature line in that packet is blank. Two text pairs on emerald are still under WCAG 2.2 AA. The signature stays a person's, and a blocker stays in the blocker list.
-
-The four repos are one sequence. [should-we-build-this](https://github.com/abamevans/should-we-build-this) before a prototype. [designer-agent-rules](https://github.com/abamevans/designer-agent-rules) while you build. [design-review-checks](https://github.com/abamevans/design-review-checks) on the pull request. This repo before you call it shipped.
+The signature line in that packet is blank. Two text pairs on emerald are still under WCAG 2.2 AA, at 2.80:1 and 3.21:1. The signature stays a person's, and a blocker stays in the blocker list.
 
 ## License
 
