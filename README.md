@@ -2,8 +2,6 @@
 
 A launch is done when the job works, the bar is written down, and someone signs it. This kit is a set of templates for that, not a process diagram.
 
-Inspired by Meaghan Choi's UXCon Vienna 2026 talk, [Design Will Never Be the Same](https://www.youtube.com/watch?v=na1OyJ3E7Kc).
-
 Where a machine can check the work, the item points at [design-review-checks](https://github.com/abamevans/design-review-checks). How the work was built should already follow [designer-agent-rules](https://github.com/abamevans/designer-agent-rules). Whether it should have been built is [should-we-build-this](https://github.com/abamevans/should-we-build-this).
 
 ## Templates
