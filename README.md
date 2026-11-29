@@ -16,6 +16,14 @@ Where a machine can check the work, the item points at [design-review-checks](ht
 | [launch-checklist.md](launch-checklist.md) | The last pass before you ship |
 | [sign-off.md](sign-off.md) | Who says it is done, and what they actually tried |
 
+## A filled packet
+
+[examples/camptourz-color-tokens](examples/camptourz-color-tokens/) is these forms filled for the public CampTourz color and border pass: `css/style.css` and `css/admin.css`, borders at 3:1 or better, blur kept on photos and maps, emerald held to availability and 360. The [design-review report](examples/camptourz-color-tokens/design-review-report.md) is the machine half of that gate.
+
+The signature line in that packet is blank. Two text pairs on emerald are still under WCAG 2.2 AA. The signature stays a person's, and a blocker stays in the blocker list.
+
+The four repos are one sequence. [should-we-build-this](https://github.com/abamevans/should-we-build-this) before a prototype. [designer-agent-rules](https://github.com/abamevans/designer-agent-rules) while you build. [design-review-checks](https://github.com/abamevans/design-review-checks) on the pull request. This repo before you call it shipped.
+
 ## License
 
 MIT. Copyright (c) 2026 Adam Evans.
