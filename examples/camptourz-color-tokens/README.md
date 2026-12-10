@@ -10,13 +10,15 @@ Checked against the public stylesheets and the home page on 29 Nov 2026. Nothing
 
 [should-we-build-this](https://github.com/abamevans/should-we-build-this) is the gate before a prototype. [designer-agent-rules](https://github.com/abamevans/designer-agent-rules) is how the work gets built. [design-review-checks](https://github.com/abamevans/design-review-checks) is the score on the pull request. This packet is the launch gate: that score, plus the rows the score cannot see.
 
+The four kits run as a loop, not a straight line: direction is set before the gate, and what you learn after shipping feeds back in. This packet is a general launch, and it is not signed, so nothing here has fed the next pass.
+
 The score for this release is [design-review-report.md](design-review-report.md). Color blockers are zero. Spacing and type are warnings, and they are listed. Stylesheet contrast is a hand measurement, because `accessibility/contrast` only reads an inline style.
 
 ## Read it in this order
 
 | File | What it records |
 |---|---|
-| [scope-and-timeline.md](scope-and-timeline.md) | The job, the paths, and what slipped out |
+| [scope-and-timeline.md](scope-and-timeline.md) | The job, the stage, the paths, and what slipped out |
 | [definition-of-done.md](definition-of-done.md) | The bar, and which checks cover it |
 | [design-review-report.md](design-review-report.md) | The run, in the printer's shape |
 | [triage.md](triage.md) | Two open contrast blockers, and the warnings that can wait |

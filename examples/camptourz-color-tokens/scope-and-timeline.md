@@ -4,6 +4,10 @@
 
 A camper on [camptourz.com](https://camptourz.com) can still tell an available site from a reserved one, and can still open a 360, after the color and border pass, in dark and in light, on a phone and on a desktop.
 
+## Stage
+
+General launch. Campers hit this pass on the public site. The roughness, promise, and first-fix lines do not apply, so they are not here.
+
 ## In this release
 
 1. Component color in `css/style.css` and `css/admin.css` comes from the semantic tokens (`--bg`, `--ink`, `--surface`, `--line`, `--line-strong`, `--green`, `--action-primary`). The hex lives on the custom properties.
@@ -29,3 +33,11 @@ A camper on [camptourz.com](https://camptourz.com) can still tell an available s
 ## Smallest proof
 
 Open the home page, open Explore, open one campground, read an available day, and open one 360. The color pass does not add an analytics event. A new event would collect a field this release does not need.
+
+## Visible fix
+
+Left open. This packet is not signed.
+
+| What we heard | What we changed | When it shipped |
+|---|---|---|
+| Not yet. |  |  |

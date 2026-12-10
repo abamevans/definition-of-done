@@ -4,6 +4,8 @@ CampTourz color tokens and border contrast. Each line is the bar for this releas
 
 Automated checks are from [design-review-checks](https://github.com/abamevans/design-review-checks). One blocker there fails the pass. Warnings from that run are in [triage.md](triage.md). The contrast check does not read a stylesheet, so the border table below is a person's measurement.
 
+Stage: general launch, named in [scope-and-timeline.md](scope-and-timeline.md). Preview roughness is not in play. Every area below is the bar for this packet.
+
 ## Design fit and finish
 
 Component rules in `css/style.css` and `css/admin.css` take color from the semantic tokens. Raw hex on a custom property is the token. Raw hex on a component rule is a miss.
@@ -81,3 +83,5 @@ The theme is custom properties in `css/style.css`. A light and dark switch does 
 The question this release answers: after the color change, can a camper still read availability and still open a 360?
 
 No new event. The proof is the path in [scope-and-timeline.md](scope-and-timeline.md), done once by hand. An event name and a dashboard are not copied into this public packet.
+
+The visible fix in that file is not written. What we heard, what we changed, and when we shipped it stay open while the signature is blank.

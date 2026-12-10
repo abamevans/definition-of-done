@@ -6,6 +6,7 @@ Done means a named person tried the job and will stand behind the checklist. Thi
 
 - Name: CampTourz color tokens and border contrast
 - Date: checked 29 Nov 2026, against the public site
+- Stage: general launch
 - Job, in one sentence: a camper can still read availability and open a 360 after the color and border pass, in dark and light, at a phone width and a desktop width.
 
 ## What I tried
@@ -27,6 +28,10 @@ The failure state I actually saw: at 1440 the panorama had not painted, so the h
 - A theme toggle.
 - Confirm which surface the availability grid sits on.
 - Schematic pins, if that fallback is ever shown.
+
+## After it ships
+
+Not yet. The visible fix is the table in [scope-and-timeline.md](scope-and-timeline.md): what we heard, what we changed, when we shipped it. It stays empty while this signature is blank.
 
 ## Sign
 

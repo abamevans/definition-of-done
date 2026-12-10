@@ -6,6 +6,11 @@ CampTourz color tokens and border contrast. A box is checked only for something 
 
 - [x] The job is one sentence, and the in-list matches what is on the public site.
 - [x] Out of scope is written down, including the fast-follows.
+- [x] The stage is general launch, and it matches [scope-and-timeline.md](scope-and-timeline.md).
+
+## Preview
+
+This packet is a general launch, so the preview boxes are not on this list.
 
 ## Checks
 
@@ -22,8 +27,11 @@ CampTourz color tokens and border contrast. A box is checked only for something 
 
 ## Learning
 
+The visible fix stays open. The two contrast blockers are what hold the signature.
+
 - [ ] The first-week question has an event, and it was seen to fire. This release does not add an event. The path was not watched in an analytics tool.
 - [ ] You know where you will read that event. There is no new event. The proof is the path in [scope-and-timeline.md](scope-and-timeline.md).
+- [ ] The visible fix is written in [scope-and-timeline.md](scope-and-timeline.md): what we heard, what we changed, when we shipped it. The signature is blank, so there is no shipped fix to record.
 
 ## Decision
 
