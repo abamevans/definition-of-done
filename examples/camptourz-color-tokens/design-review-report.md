@@ -2,7 +2,7 @@
 
 CampTourz color tokens and border contrast. Public files only: `css/style.css` and `css/admin.css` on [camptourz.com](https://camptourz.com), as fetched on 29 Nov 2026.
 
-This is the launch gate from [design-review-checks](https://github.com/abamevans/design-review-checks), pointed at those two sheets. The printer below matches that tool: file, then severity, line, rule, and the change to make. `npm run design-review` was not executed inside the CampTourz repo for this write-up. The same declaration, color, spacing, and font-size rules were run here on the public CSS. Treat the counts as that run. Re-run the tool on the product tree before you sign [sign-off.md](sign-off.md).
+This is the launch gate from [design-review-checks](https://github.com/adamevansdesign/design-review-checks), pointed at those two sheets. The printer below matches that tool: file, then severity, line, rule, and the change to make. `npm run design-review` was not executed inside the CampTourz repo for this write-up. The same declaration, color, spacing, and font-size rules were run here on the public CSS. Treat the counts as that run. Re-run the tool on the product tree before you sign [sign-off.md](sign-off.md).
 
 ## Config for this release
 
@@ -60,7 +60,7 @@ Label, alt, clickable element, contrast, and copy did not fire. Those checks ski
 
 ## What changed since the earlier read-only pass
 
-[design-review-checks](https://github.com/abamevans/design-review-checks) records an earlier read-only pass on camptourz.com: color, spacing, and type failed together inside `style.css` (645 blockers), copy on the home, explore, and campground pages was clean, and stylesheet contrast did not run. That 645 is a different severity setup (those three rules as blockers) on an earlier tree. It is not the number below.
+[design-review-checks](https://github.com/adamevansdesign/design-review-checks) records an earlier read-only pass on camptourz.com: color, spacing, and type failed together inside `style.css` (645 blockers), copy on the home, explore, and campground pages was clean, and stylesheet contrast did not run. That 645 is a different severity setup (those three rules as blockers) on an earlier tree. It is not the number below.
 
 This run, with this release's severities: color findings 0. The component rules use `var(--token)`. The hex sits on the custom properties.
 
@@ -106,8 +106,8 @@ Line 19 of `css/admin.css` is `gap: 16px` on `.admin-header`. Line 225 of `css/s
 
 ## How this plugs into the gate
 
-1. [should-we-build-this](https://github.com/abamevans/should-we-build-this) already answered whether the product should exist. This release does not reopen that. It is a visual pass on a public site.
-2. [designer-agent-rules](https://github.com/abamevans/designer-agent-rules) is the brief for the work: tokens, states, contrast, and copy, written so an agent can be held to them.
+1. [should-we-build-this](https://github.com/adamevansdesign/should-we-build-this) already answered whether the product should exist. This release does not reopen that. It is a visual pass on a public site.
+2. [designer-agent-rules](https://github.com/adamevansdesign/designer-agent-rules) is the brief for the work: tokens, states, contrast, and copy, written so an agent can be held to them.
 3. This report is step 3. `design-system/hardcoded-color` is the machine row for the token move.
 4. [definition-of-done.md](definition-of-done.md) is step 4. The rows the machine skipped are filled by hand: stylesheet borders, the two text pairs, the keyboard path, the states, the two widths, and the decision to add no event.
 

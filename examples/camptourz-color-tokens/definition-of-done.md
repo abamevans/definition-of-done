@@ -2,7 +2,7 @@
 
 CampTourz color tokens and border contrast. Each line is the bar for this release. The run behind the check names is [design-review-report.md](design-review-report.md).
 
-Automated checks are from [design-review-checks](https://github.com/abamevans/design-review-checks). One blocker there fails the pass. Warnings from that run are in [triage.md](triage.md). The contrast check does not read a stylesheet, so the border table below is a person's measurement.
+Automated checks are from [design-review-checks](https://github.com/adamevansdesign/design-review-checks). One blocker there fails the pass. Warnings from that run are in [triage.md](triage.md). The contrast check does not read a stylesheet, so the border table below is a person's measurement.
 
 Stage: general launch, named in [scope-and-timeline.md](scope-and-timeline.md). Preview roughness is not in play. Every area below is the bar for this packet.
 
@@ -24,7 +24,7 @@ Checks: `design-system/hardcoded-color` is a blocker for this release. Findings:
 
 The public site is HTML and CSS, so `design-system/unknown-component` has nothing to flag. No new component was added for this pass. Admin shares the same tokens rather than a second palette.
 
-How the screen was built should already follow [designer-agent-rules](https://github.com/abamevans/designer-agent-rules): tokens, states, and an accessibility bar written down before the file is called done.
+How the screen was built should already follow [designer-agent-rules](https://github.com/adamevansdesign/designer-agent-rules): tokens, states, and an accessibility bar written down before the file is called done.
 
 ## Accessibility
 
@@ -63,7 +63,7 @@ If the availability grid is painted on `--surface-raised` rather than `--surface
 
 Copy checks do not run on CSS. This packet did not scan the HTML. The home page headline and the campfire button say what the screen does: see the campsite, then explore the map. Buttons that were read: "Explore the map", "Click to explore 360°", "Tap to explore 360°".
 
-An earlier read-only pass, recorded in [design-review-checks](https://github.com/abamevans/design-review-checks), found the copy on the home, explore, and campground pages clean against the sample guidelines. That pass is not this run.
+An earlier read-only pass, recorded in [design-review-checks](https://github.com/adamevansdesign/design-review-checks), found the copy on the home, explore, and campground pages clean against the sample guidelines. That pass is not this run.
 
 ## States
 

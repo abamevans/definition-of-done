@@ -2,7 +2,7 @@
 
 Before you say a pass is finished, fill [definition-of-done.md](definition-of-done.md) and [launch-checklist.md](launch-checklist.md) for the scope in [scope-and-timeline.md](scope-and-timeline.md). Name the stage there: preview or general launch. A preview may be rough only in the ways that file names. It is never rough on a blocker finding, on critical-path accessibility, or on copy that states the wrong outcome. A preview states the promise and the date of the first visible fix.
 
-Run the checks in [design-review-checks](https://github.com/abamevans/design-review-checks) on the UI you touched. If a blocker finding remains, the work is not done. Put it in [triage.md](triage.md). Do not move a blocker to fast-follow to clear the list.
+Run the checks in [design-review-checks](https://github.com/adamevansdesign/design-review-checks) on the UI you touched. If a blocker finding remains, the work is not done. Put it in [triage.md](triage.md). Do not move a blocker to fast-follow to clear the list.
 
 [examples/camptourz-color-tokens](examples/camptourz-color-tokens/) is a filled packet, with the design-review report attached. Copy its shape. The open contrast blocker there stays a blocker.
 

@@ -4,7 +4,7 @@ Each area is done only when the line under it is true. "Looks fine" is not a lin
 
 A filled packet is [examples/camptourz-color-tokens](examples/camptourz-color-tokens/). Copy its shape onto a real release. The open contrast blocker in that packet stays a blocker.
 
-Automated checks are from [design-review-checks](https://github.com/abamevans/design-review-checks). One blocker there fails the pass. A warning is not a pass. Checks do not cover every line below. Where they do not, a person still has to look.
+Automated checks are from [design-review-checks](https://github.com/adamevansdesign/design-review-checks). One blocker there fails the pass. A warning is not a pass. Checks do not cover every line below. Where they do not, a person still has to look.
 
 ## Stage
 

@@ -11,7 +11,7 @@ Done means a named person tried the job and will stand behind the checklist. Thi
 
 ## What I tried
 
-Read `css/style.css` and `css/admin.css` on camptourz.com. Ran the color, spacing, and font-size rules from [design-review-checks](https://github.com/abamevans/design-review-checks) on those two files. Measured the border pairs and the text pairs in [definition-of-done.md](definition-of-done.md).
+Read `css/style.css` and `css/admin.css` on camptourz.com. Ran the color, spacing, and font-size rules from [design-review-checks](https://github.com/adamevansdesign/design-review-checks) on those two files. Measured the border pairs and the text pairs in [definition-of-done.md](definition-of-done.md).
 
 Opened the home page at 390 by 844. The header, the hero photo, the campfire "Explore the map" button, and the featured section fit the width. Opened it again at 1440 by 900. The search field, the headline, the campfire button, and the 360 control sat in one row of the hero, with featured campgrounds below.
 
