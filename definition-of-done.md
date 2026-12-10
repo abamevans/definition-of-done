@@ -1,10 +1,18 @@
 # Definition of done
 
-Each area is done only when the line under it is true. "Looks fine" is not a line.
+Each area is done only when the line under it is true. "Looks fine" is not a line. On a preview, named roughness is the exception, and only for the kinds [scope-and-timeline.md](scope-and-timeline.md) allows.
 
 A filled packet is [examples/camptourz-color-tokens](examples/camptourz-color-tokens/). Copy its shape onto a real release. The open contrast blocker in that packet stays a blocker.
 
 Automated checks are from [design-review-checks](https://github.com/abamevans/design-review-checks). One blocker there fails the pass. A warning is not a pass. Checks do not cover every line below. Where they do not, a person still has to look.
+
+## Stage
+
+Name it in [scope-and-timeline.md](scope-and-timeline.md). Preview or general launch. A preview is early access or a research preview.
+
+On a general launch, every area below is the bar.
+
+On a preview, you may ship the roughness named in that file. A preview is never rough on a blocker finding, on accessibility of the paths in the in-list (the critical path), or on copy that states the wrong outcome. The screen tells people we will iterate, and it names the date the first visible fix ships.
 
 ## Design fit and finish
 
@@ -49,3 +57,5 @@ Not automated by design-review-checks.
 The one question this release is supposed to answer has an event. You know the event name, when it fires, and where you will read it. You are not collecting a field you do not need.
 
 Not automated by design-review-checks.
+
+After it ships, write the visible fix in [scope-and-timeline.md](scope-and-timeline.md): what we heard, what we changed, and when we shipped it. A number with no visible change is not the loop. On a preview, the first row is the fix you dated under Stage.

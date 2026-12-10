@@ -112,3 +112,5 @@ Line 19 of `css/admin.css` is `gap: 16px` on `.admin-header`. Line 225 of `css/s
 4. [definition-of-done.md](definition-of-done.md) is step 4. The rows the machine skipped are filled by hand: stylesheet borders, the two text pairs, the keyboard path, the states, the two widths, and the decision to add no event.
 
 One blocker fails the pass. The machine found none. The hand pass found two. The signature stays blank.
+
+This is one pass, on a general launch. The kits loop: what you learn after a signed ship feeds the next decision. This packet is not signed, so nothing here has fed that decision. A preview would not move these two text pairs either.
